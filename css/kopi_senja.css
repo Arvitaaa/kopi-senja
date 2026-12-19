@@ -1,0 +1,589 @@
+/* Tema Kopi Senja */
+:root {
+  --kopi-gelap: #2f1d18;
+  --kopi: #6f4e37;
+  --krem: #f7efe5;
+  --senja: #c8874b;
+  --teks: #49372d;
+  --putih-hangat: #fffaf4;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 82px;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: var(--teks);
+  background: var(--putih-hangat);
+}
+
+h1, h2, h3, h4, .section-heading, .masthead-heading {
+  font-family: "Playfair Display", serif;
+}
+
+p {
+  line-height: 1.8;
+}
+
+.brand-logo {
+  width: auto;
+  height: 43px;
+  display: block;
+}
+
+#mainNav {
+  padding-top: 13px;
+  padding-bottom: 13px;
+  background: rgba(47, 29, 24, 0.96);
+  box-shadow: 0 5px 24px rgba(31, 20, 16, 0.12);
+}
+
+#mainNav .navbar-nav .nav-link {
+  color: rgba(255, 250, 244, 0.88);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  padding: 0.8rem 0.9rem;
+}
+
+#mainNav .navbar-nav .nav-link:hover,
+#mainNav .navbar-nav .nav-link:focus {
+  color: #e8b77f;
+}
+
+#mainNav .navbar-toggler {
+  border-color: rgba(255,255,255,.35);
+  color: #fffaf4;
+  font-size: .78rem;
+}
+
+.dropdown-menu {
+  border: 0;
+  border-radius: 12px;
+  padding: 0.5rem;
+  background: var(--kopi-gelap);
+  box-shadow: 0 12px 28px rgba(0,0,0,.18);
+}
+
+.dropdown-item {
+  color: var(--putih-hangat);
+  border-radius: 7px;
+  padding: 0.65rem 0.85rem;
+  font-size: .88rem;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+  color: white;
+  background: var(--kopi);
+}
+
+/* Hero */
+header.masthead {
+  position: relative;
+  min-height: 760px;
+  height: 100vh;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  text-align: left;
+  background:
+    linear-gradient(90deg, rgba(32, 19, 14, .82) 0%, rgba(32, 19, 14, .55) 48%, rgba(32, 19, 14, .12) 100%),
+    url("../assets/img/hero-kopi.jpg") center center / cover no-repeat;
+}
+
+.hero-content {
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+
+.hero-eyebrow,
+.eyebrow {
+  color: var(--senja);
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.masthead-heading {
+  color: #fffaf4;
+  font-size: clamp(3rem, 6vw, 5.7rem);
+  line-height: 1.08;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.masthead-heading span {
+  color: #e8b77f;
+}
+
+.hero-description {
+  max-width: 540px;
+  color: rgba(255,250,244,.88);
+  font-size: 1.02rem;
+  margin-bottom: 32px;
+}
+
+.btn-primary {
+  color: #fff !important;
+  background: var(--senja);
+  border-color: var(--senja);
+  border-radius: 999px;
+  padding: 13px 25px;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .07em;
+  transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: #a96835;
+  border-color: #a96835;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(111, 78, 55, .2);
+}
+
+.btn-outline-primary {
+  color: var(--kopi);
+  border-color: var(--kopi);
+  border-radius: 999px;
+  padding: 11px 20px;
+  font-weight: 600;
+}
+
+.btn-outline-primary:hover {
+  background: var(--kopi);
+  border-color: var(--kopi);
+  color: white;
+}
+
+.scroll-cue {
+  position: absolute;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fffaf4;
+  font-size: 1.1rem;
+  opacity: .85;
+}
+
+/* Section umum */
+.page-section {
+  padding: 100px 0;
+}
+
+.bg-krem {
+  background: var(--krem);
+}
+
+.section-intro {
+  max-width: 720px;
+  margin: 0 auto 48px;
+}
+
+.section-heading {
+  color: var(--kopi-gelap);
+  font-size: clamp(2.1rem, 4vw, 3.1rem);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 12px;
+  text-transform: none;
+}
+
+.section-subheading {
+  color: #8c7769;
+  font-family: "Poppins", sans-serif;
+  font-size: .95rem;
+  font-style: normal;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+/* Tentang kami */
+.about-photo-grid {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  grid-template-rows: repeat(3, 135px);
+  gap: 14px;
+}
+
+.about-photo {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(57, 36, 25, .12);
+}
+
+.about-photo-main {
+  grid-row: 1 / 4;
+}
+
+.about-copy h3 {
+  color: var(--kopi-gelap);
+  font-size: 2rem;
+  margin-bottom: 18px;
+}
+
+.about-copy > p {
+  color: #756256;
+  margin-bottom: 25px;
+}
+
+.about-detail {
+  display: grid;
+  gap: 18px;
+  margin: 24px 0;
+}
+
+.about-detail > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.about-detail i {
+  color: var(--senja);
+  font-size: 1.15rem;
+  width: 22px;
+  margin-top: 4px;
+}
+
+.about-detail strong,
+.about-detail small {
+  display: block;
+}
+
+.about-detail strong {
+  color: var(--kopi-gelap);
+  font-size: .92rem;
+}
+
+.about-detail small {
+  color: #8c7769;
+  font-size: .82rem;
+  line-height: 1.6;
+  margin-top: 3px;
+}
+
+.text-link {
+  color: var(--kopi);
+  font-weight: 700;
+  font-size: .9rem;
+  text-decoration: none;
+}
+
+.text-link:hover {
+  color: var(--senja);
+}
+
+/* Form */
+.booking-form {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 35px;
+  background: #fffaf5;
+  border: 1px solid rgba(111,78,55,.08);
+  border-radius: 20px;
+  box-shadow: 0 15px 45px rgba(57, 36, 25, .07);
+}
+
+.form-label {
+  color: var(--kopi-gelap);
+  font-size: .86rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.form-control,
+.form-select {
+  min-height: 48px;
+  border: 1px solid #e6d8ca;
+  border-radius: 10px;
+  background-color: #fff;
+  color: var(--teks);
+  font-family: "Poppins", sans-serif;
+  font-size: .88rem;
+  padding: 11px 14px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--senja);
+  box-shadow: 0 0 0 .2rem rgba(200,135,75,.15);
+}
+
+/* Paket stall */
+.package-card {
+  position: relative;
+  padding: 42px 30px;
+  text-align: center;
+  background: #fffaf5;
+  border: 1px solid rgba(111,78,55,.1);
+  border-radius: 22px;
+  box-shadow: 0 14px 35px rgba(57, 36, 25, .07);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.package-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 45px rgba(57, 36, 25, .12);
+}
+
+.package-featured {
+  background: var(--kopi-gelap);
+  color: #fffaf4;
+}
+
+.package-label {
+  display: inline-block;
+  color: var(--senja);
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.package-card h3 {
+  color: inherit;
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.package-card p {
+  color: #8c7769;
+  font-size: .9rem;
+}
+
+.package-featured p {
+  color: rgba(255,250,244,.72);
+}
+
+.package-price {
+  color: var(--senja);
+  font-size: 1.65rem;
+  font-weight: 700;
+  margin: 24px 0;
+}
+
+.package-note {
+  color: #8c7769;
+  font-size: .82rem;
+  margin: 28px 0 0;
+}
+
+/* Menu: foto dibuat persegi tanpa mengubah file aslinya */
+.menu-section {
+  background: #fffaf4;
+}
+
+.menu-card {
+  overflow: hidden;
+  background: white;
+  border: 1px solid rgba(111,78,55,.08);
+  border-radius: 18px;
+  box-shadow: 0 10px 28px rgba(57,36,25,.07);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 36px rgba(57,36,25,.12);
+}
+
+.menu-card .card-img-top {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+}
+
+.menu-card .card-body {
+  padding: 20px 12px 22px;
+}
+
+.menu-card h3 {
+  color: var(--kopi-gelap);
+  font-family: "Poppins", sans-serif;
+  font-size: .98rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.menu-card p {
+  color: var(--senja);
+  font-size: .95rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Tim dan galeri */
+.team-card {
+  height: 100%;
+  padding: 18px 18px 24px;
+  text-align: center;
+  background: #fffaf5;
+  border-radius: 18px;
+  box-shadow: 0 10px 28px rgba(57,36,25,.06);
+}
+
+.team-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 35%;
+  border-radius: 13px;
+  margin-bottom: 20px;
+}
+
+.team-card h3 {
+  color: var(--kopi-gelap);
+  font-size: 1.35rem;
+  margin-bottom: 7px;
+}
+
+.team-card p {
+  color: #8c7769;
+  font-size: .83rem;
+  margin-bottom: 0;
+}
+
+.gallery-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 16px;
+  transition: transform .25s ease, filter .25s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.025);
+  filter: saturate(1.08);
+}
+
+/* Footer */
+.site-footer {
+  padding: 65px 0 22px;
+  background: var(--kopi-gelap);
+  color: rgba(255,250,244,.78);
+}
+
+.footer-logo {
+  width: auto;
+  height: 48px;
+  max-width: 100%;
+  margin-bottom: 15px;
+}
+
+.footer-tagline {
+  color: rgba(255,250,244,.62);
+  font-size: .85rem;
+}
+
+.site-footer h3 {
+  color: #fffaf4;
+  font-family: "Poppins", sans-serif;
+  font-size: .95rem;
+  font-weight: 600;
+  margin: 8px 0 18px;
+}
+
+.site-footer p {
+  font-size: .82rem;
+  margin-bottom: 10px;
+}
+
+.site-footer p i {
+  color: var(--senja);
+  margin-right: 8px;
+}
+
+.social-links {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.social-links a {
+  display: inline-flex;
+  width: 38px;
+  height: 38px;
+  align-items: center;
+  justify-content: center;
+  color: #fffaf4;
+  background: rgba(255,255,255,.1);
+  border-radius: 50%;
+  text-decoration: none;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.social-links a:hover {
+  color: white;
+  background: var(--senja);
+  transform: translateY(-2px);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,.13);
+  color: rgba(255,250,244,.5);
+  font-size: .75rem;
+  margin-top: 42px;
+  padding-top: 20px;
+  text-align: center;
+}
+
+@media (max-width: 767.98px) {
+  header.masthead {
+    min-height: 680px;
+    height: 88vh;
+    background-position: 58% center;
+  }
+
+  .masthead-heading {
+    font-size: clamp(2.7rem, 12vw, 4.3rem);
+  }
+
+  .hero-description {
+    max-width: 420px;
+    font-size: .92rem;
+  }
+
+  .page-section {
+    padding: 72px 0;
+  }
+
+  .section-intro {
+    margin-bottom: 35px;
+  }
+
+  .about-photo-grid {
+    grid-template-rows: repeat(3, 105px);
+    gap: 10px;
+  }
+
+  .booking-form {
+    padding: 22px 16px;
+  }
+
+  .menu-card .card-body {
+    padding: 15px 8px 18px;
+  }
+
+  .menu-card h3 {
+    font-size: .82rem;
+  }
+
+  .menu-card p {
+    font-size: .86rem;
+  }
+}
